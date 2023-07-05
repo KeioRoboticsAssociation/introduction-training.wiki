@@ -5,4 +5,4 @@
 
 電装班
 
-[制御班](https://github.com/KeioRoboticsAssociation/introduction-training.wiki.git)
+[制御班](https://github.com/KeioRoboticsAssociation/introduction-training/wiki/%E5%88%B6%E5%BE%A1%E7%8F%AD)
