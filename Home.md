@@ -1,10 +1,12 @@
 # 新人向け資料ページへようこそ
+講習会資料が一元管理されたページです。
+実際の資料は各レポジトリで保管されていて基本的にはKRA内部にあるのでメンバーであればだれでも編集できます。
+各資料の扱いについてはそれぞれのレポジトリのREADMEに記載されていると思うのでそちらに従ってください。
 
 ## 講習会資料
-<!-- 相対リンクは死んでいる可能性あり -->
-[機構班](./mech/Lecture1_SOLIDWORKSintro.md)
+[機構班](https://github.com/KeioRoboticsAssociation/introduction-training/wiki/%E6%A9%9F%E6%A7%8B%E7%8F%AD)
 
-[電装班](./elec/Lecture1.md)
+[電装班]()
 
-[制御班](./control/Lecture1.md)
+[制御班](https://github.com/KeioRoboticsAssociation/introduction-training/wiki/%E5%88%B6%E5%BE%A1%E7%8F%AD)
 
